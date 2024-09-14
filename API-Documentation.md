@@ -184,6 +184,12 @@
         "church": {
           "name": "string"
         },
+        "culmination_feast": "string",
+        "culmination_feast_date": "string",
+        "image": "string",
+        "image_thumbnail": "integer",
+        "url": "string",
+        "image": "string",
         "participant_count": "integer",
         "description": "string",
         "countdown": "string",
@@ -212,6 +218,12 @@
       "church": {
         "name": "string"
       },
+      "culmination_feast": "string",
+      "culmination_feast_date": "string",
+      "image": "string",
+      "image_thumbnail": "integer",
+      "url": "string",
+      "image": "string",
       "participant_count": "integer",
       "description": "string",
       "countdown": "string",
