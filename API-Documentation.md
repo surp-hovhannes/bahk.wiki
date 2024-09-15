@@ -244,7 +244,7 @@
 
 ### Join Fast
 - **URL**: `/api/fasts/join/`
-- **Method**: POST
+- **Method**: PATCH
 - **Description**: Join a fast.
 - **Parameters**:
   - `fast_id`: integer (Fast ID)
@@ -267,7 +267,7 @@
 
 ### Leave Fast
 - **URL**: `/api/fasts/leave/`
-- **Method**: POST
+- **Method**: PATCH
 - **Description**: Leave a fast.
 - **Parameters**:
   - `fast_id`: integer (Fast ID)
