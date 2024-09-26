@@ -198,7 +198,9 @@
         "end_date": "string",
         "joined": "boolean",
         "has_passed": "boolean",
-        "next_fast_date": "string"
+        "next_fast_date": "string",
+        "total_number_of_days": "integer",
+        "current_day_number": "integer"
       }
     ]
     ```
@@ -232,7 +234,9 @@
       "end_date": "string",
       "joined": "boolean",
       "has_passed": "boolean",
-      "next_fast_date": "string"
+      "next_fast_date": "string",
+      "total_number_of_days": "integer",
+      "current_day_number": "integer"
     }
     ```
   - **HTTP 404 Not Found**: 
